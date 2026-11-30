@@ -32,12 +32,13 @@ Start a new Claude Code session afterwards; the skill list is read at session st
 
 - A Unity project. Project-specific rules (assemblies, docs, commit approval, board) live in the
   project's `CLAUDE.md` and take precedence over the skill.
-- Nothing else is required. These companions are used when present, each with a fallback (SKILL.md §0):
+- Nothing else is required. These companions are used when present, each with a fallback
+  ([SKILL.md §0](unity-flow/SKILL.md#0-companions-are-optional)):
 
 | Companion | Role in unity-flow |
 |---|---|
-| `unity-docs` skill | confirms Unity / package APIs while planning, building and reviewing |
-| `unity-changelog` skill | checks failures from Unity or package code before debugging them |
+| [`unity-docs`](https://github.com/finex7070/UnityDocsSkill) skill | confirms Unity / package APIs while planning, building and reviewing |
+| [`unity-changelog`](https://github.com/finex7070/UnityChangelogSkill) skill | checks failures from Unity or package code before debugging them |
 | Unity MCP server / `unity-cli` | compile, tests, scene and prefab work, play-mode checks |
-| Token Optimizer plugin | archived large results, read outlines, checkpoints across compaction |
-| `kanboard` skill | board status and comments after finished work |
+| [Token Optimizer](https://github.com/alexgreensh/token-optimizer) plugin | archived large results, read outlines, checkpoints across compaction |
+| [`kanboard`](https://github.com/finex7070/KanboardSkill) skill | board status and comments after finished work |
